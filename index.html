@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photo Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Photo Gallery</h1>
+
+<div class="gallery">
+  <img src="https://picsum.photos/300?1" onclick="openModal(this)">
+  <img src="https://picsum.photos/300?2" onclick="openModal(this)">
+  <img src="https://picsum.photos/300?3" onclick="openModal(this)">
+  <img src="https://picsum.photos/300?4" onclick="openModal(this)">
+  <img src="https://picsum.photos/300?5" onclick="openModal(this)">
+  <img src="https://picsum.photos/300?6" onclick="openModal(this)">
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal" onclick="closeModal()">
+  <img id="modalImg">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
